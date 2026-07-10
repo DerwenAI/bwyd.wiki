@@ -11,4 +11,4 @@ _IFIP_ (March 1995)
 
 ## QC001
 
-What are all of the components required for preparing a given `bwyd:Recipe`, including those which get prepared in advance?
+What are all of the `bwyd:Closure` components required for preparing a given `bwyd:Recipe`, including those which get prepared in advance?
