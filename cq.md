@@ -14,3 +14,6 @@ Which components are required for preparing a given recipe, including those prep
 
 ## QC-002
 Which recipes are available for a given category of prepared food?
+
+## QC-003
+Which recipes have been tagged with a given keyword?
