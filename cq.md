@@ -8,6 +8,7 @@ Primary source:
 **Michael Grüninger**, **Mark Stephen Fox**  
 _IFIP_ (March 1995)
 
+
 ## QC001
 
-foo
+What are all of the components required for preparing a given `bwyd:Recipe`, including those which get prepared in advance?
