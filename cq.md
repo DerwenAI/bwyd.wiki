@@ -10,7 +10,7 @@ _IFIP_ (March 1995)
 
 
 ## QC-001
-Which components are required for preparing a given recipe, recursively including those prepared in advance?
+Which components are required to prepare a given recipe, recursively including those prepared in advance?
 
 ## QC-002
 Which recipes are available for a given category of prepared food?
