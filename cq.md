@@ -1,0 +1,13 @@
+# Competency Questions
+
+According to Jessica Talisman in _The Ontology Pipeline®_:
+> A _competency question_ (CQ) is a natural-language question that the ontology, when combined with real instance data, must be able to answer. Every class, property, and axiom defined must trace back to at least one competency question it helps answer.
+
+Primary source:  
+["The Role of Competency Questions in Enterprise Engineering"](https://doi.org/10.1007/978-0-387-34847-6_3)  
+**Michael Grüninger**, **Mark Stephen Fox**  
+_IFIP_ (March 1995)
+
+## QC001
+
+foo
