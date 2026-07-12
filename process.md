@@ -23,7 +23,7 @@ Definitions used here draw from the following primary sources:
 * [LMRI](https://www.dublincore.org/specifications/lrmi/) as a domain ontology for describing **learning resources**.
 * [BBO](https://www.irit.fr/recherches/MELODI/ontologies/BBO) as a BPMN-based ontology for **process description**.
 
-Learning is the main activity being modeled, since **learning and re-learning** culinary work is the primary intent for the Bwyd language. If chefs know a process by heart, they will simply execute that. However, there are many reasons why processes must be adapted: seasonal variation for ingredients, economic constraints, food allergies for a client, and so on, There are also many reasons why a given chef or food production team will use highly specific terms, such as the kinds of salt -- which have dramatic effects in the results. The learning aspects are especially oriented toward the support of effective **note-taking**.
+Learning is the main activity being modeled, since **learning and re-learning** culinary work is the primary intent for the Bwyd language. If chefs know a process by heart, they will simply execute that. However, there are many reasons why processes must be adapted: seasonal variation for ingredients, economic constraints, food allergies for a client, and so on, There are also many reasons why a given chef or food production team will use highly specific terms (e.g., the kinds of salt) which can have dramatic effects in outcomes. The learning aspects here are especially oriented toward support for effective **note-taking**.
 
 Overall the process used here is based on:
 
