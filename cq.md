@@ -17,3 +17,6 @@ Which recipes are available for a given category of prepared food?
 
 ## QC-003
 Which recipes have been tagged with a given keyword?
+
+## QC-004
+What is the density (g/ml) of each ingredient, for measurement conversions?
