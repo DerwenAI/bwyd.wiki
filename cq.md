@@ -20,3 +20,6 @@ Which recipes have been tagged with a given keyword?
 
 ## QC-004
 What is the density (g/ml) of each ingredient, for measurement conversions?
+
+## QC-005
+What are the items available in your pantry?
